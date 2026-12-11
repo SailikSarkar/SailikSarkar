@@ -11,6 +11,7 @@ My work spans high-throughput Java services, database optimization, distributed 
 <p align="left">
   <a href="https://www.linkedin.com/in/sailiksarkar/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:sarkarsailik1995@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://indielink.in/sailiksarkar"><img src="https://img.shields.io/badge/Indielink_Profile-Explore-EA4335?style=flat-square&logoColor=green" alt="Portfolio"></a>
   <a href="https://portfolio.sailik.in/"><img src="https://img.shields.io/badge/Portfolio-Explore-181717?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://github.com/SailikSarkar"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
