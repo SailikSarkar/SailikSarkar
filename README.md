@@ -1,222 +1,254 @@
-<div align="center">
+# Sailik Sarkar
 
-# 👋 Hello, I'm Sailik Sarkar
+### Backend Engineer · Distributed Systems · AI Infrastructure
 
-### Backend Engineer • DevOps Architect • Infrastructure enthusiast
+I design, build, and operate backend systems, production applications, and infrastructure — with a focus on performance, security, and reliability.
 
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sailiksarkar/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarkarsailik1995@gmail.com)
+My work spans high-throughput Java services, database optimization, distributed deployments, Kubernetes infrastructure, and custom AI agent runtimes. I work across the full engineering lifecycle: architecture, implementation, deployment, observability, and operations.
 
-<!-- <img src="https://komarev.com/ghprofileviews/?username=SailikSarkar&style=for-the-badge&color=brightgreen" alt="Profile Views" /> -->
+**18+ applications delivered · 10+ Kubernetes production environments managed · 3 years of independent engineering experience**
 
-</div>
-
----
-
-### 🚀 Flagship Project – IndieLink
-**Tech Stack:** Spring Boot • React • PostgreSQL • Redis • Elasticsearch • WebSockets • Docker • Kubernetes • Calico • Cloudflare
-
-🌐 Live Platform: https://indielink.in  
-
-IndieLink is a full-stack creator platform built entirely from scratch — designed for creators, freelancers, and professionals who want full control over their public identity.
-
-Not just a link-in-bio tool.  
-A production-grade social + analytics + real-time system.
-
-- 🎨 9 Custom Themes + Full CSS Control
-- 🔗 Public profiles with custom slugs (CSR + SSR hydration)
-- 📊 Advanced analytics (heatmaps, referrers, device, OS, geo distribution)
-- 💬 Real-time WebSocket chat (file sharing up to 30MB)
-- 👥 Social network (friend requests + nested comments)
-- 🔎 AI-powered Elasticsearch global search
-- 🔐 Enterprise-grade authentication & split-JWT architecture
-- 📱 Telegram-style session manager
-- 🔔 Real-time login alerts with device/IP intelligence
-- 💳 Secure payments via Razorpay + Razorpay X
-
-**Security Architecture**
-
-- 🛡️ Split-JWT (HTTP-only cookies)
-- 🔐 AES-GCM encryption for sensitive fields
-- 🔑 bcrypt password hashing
-- 🚫 Redis token blacklisting
-- 🧾 CSRF double-cookie strategy
-- 📊 Endpoint-level rate limiting
-- 🌍 TLS 1.3 via Cloudflare Tunnel
-- 🧱 Calico default deny-all network policies
-- 🔑 mTLS service-to-service encryption
-- 🧬 SPIFFE workload identity
-- 💾 Longhorn distributed persistent storage
-- 🔄 Velero automated cluster backups
-
-**Impact:** Fully self-hosted production platform • Zero security incidents • Real-time analytics engine • Observability stack (Prometheus + Grafana + Loki) • Hardened zero-trust Kubernetes architecture
+<p align="left">
+  <a href="https://www.linkedin.com/in/sailiksarkar/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sarkarsailik1995@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://portfolio.sailik.in/"><img src="https://img.shields.io/badge/Portfolio-Explore-181717?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://github.com/SailikSarkar"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
 ---
 
- 
+## Engineering Focus
 
- ## 🚀 About 
+| Area | Focus |
+|---|---|
+| Backend Engineering | Java 21, Spring Boot, Project Loom, concurrency, API design |
+| Distributed Systems | Service communication, asynchronous processing, caching, workload coordination |
+| Database Engineering | MySQL/InnoDB, PostgreSQL, Redis, ClickHouse, query optimization |
+| Performance Engineering | Throughput, latency, JVM tuning, garbage collection, memory efficiency |
+| Infrastructure | Kubernetes, Docker, Linux, persistent storage, deployment operations |
+| Application Security | Spring Security, mTLS, SPIFFE, JWT, CSRF, AES-GCM, network policies |
+| AI Systems | Agent orchestration, LLM integrations, voice, vision, browser automation |
 
-I design and operate self-hosted, production-grade infrastructure with a focus on reliability, security, and observability.
+## Selected Engineering Work
 
-- 🌐 Self-managed Kubernetes cluster with long-running uptime and zero-downtime deployments
-- ⚡ **4.2TB+ media processed** in the last 18 days with sub-150ms latency
-- 🎯 **6+ enterprise systems** with split-JWT security, Elasticsearch, Redis, WebSockets
-- 🛠️ Designed authentication subsystems that defend against XSS, CSRF, and token theft
-- 📊 Full observability stack (Prometheus + Grafana) with real-time alerting
+### [IndieLink](https://indielink.in/)
+**Creator Platform · Founder & Independent Engineer · Production**
 
-Currently building autonomous AI systems focused on incident reasoning and self-auditing infrastructure decisions.
+A full-stack creator platform developed and operated independently. IndieLink combines public creator profiles, collaborative publishing, real-time communication, community features, and behavioral analytics.
 
----
+**Architecture and engineering**
+- Built the backend using Java 21, Spring Boot, Project Loom, JDBC, and MySQL/InnoDB.
+- Designed read-optimized data access using CQRS-oriented projections, keyset pagination, batched hydration, in-memory aggregation, and Redis caching.
+- Implemented a custom five-layer Spring Security filter chain, session management, token revocation, CSRF protection, and AES-GCM encryption for sensitive data.
+- Built Redis-backed slug resolution, token blacklisting, and Lua-based IP rate limiting.
+- Integrated ClickHouse for analytics covering traffic sources, security events, engagement, retention, and interaction patterns.
+- Implemented crawler-aware server-side rendering and client-side hydration using Spring Boot, React, and Vite.
+- Developed real-time messaging, media sharing, collaborative editing, version comparison, publishing workflows, and public/private community spaces.
+- Operated self-managed Kubernetes infrastructure using Calico, mTLS, SPIFFE, Longhorn, and Velero.
+- Built Rust-based media processing and compression workflows.
 
+**Operational impact**
+- Operated a live, multi-region production platform with approximately **98.73% recorded application uptime** over the measured period.
+- Integrated application delivery, collaboration, communication, analytics, and infrastructure operations into one independently maintained platform.
 
-## 💻 Tech Arsenal
-
-### Backend & Frameworks
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Lexical](https://img.shields.io/badge/Lexical-000000?style=for-the-badge&logo=lexical&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Infrastructure & DevOps
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Databases & Caching
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-
-### Observability & Monitoring
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Loki](https://img.shields.io/badge/Loki-00B9FF?style=for-the-badge&logo=grafana&logoColor=white)
+**Core technologies:** Java 21 · Spring Boot · MySQL · JDBC · Redis · ClickHouse · React · Vite · Rust · Kubernetes · Calico · SPIFFE · Longhorn
 
 ---
 
+### Roxy AI / Omni Studio
+**Voice-First Autonomous AI Agent · Creator & System Architect · Private Working System**
 
-<!--
-## 📊 Contribution Activity
+A custom multi-runtime AI agent system designed to coordinate language models, voice interfaces, vision, browser automation, and software engineering workflows.
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SailikSarkar&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=00C7B7&line=00C7B7&point=FFFFFF)
+**Architecture and engineering**
+- Built the primary orchestration runtime using Java 21, Spring Boot, and Project Loom.
+- Integrated Python-based LLM, speech-to-text, text-to-speech, and vision capabilities through gRPC and Protocol Buffers.
+- Developed a Go client daemon using binary Protocol Buffers over WebSockets.
+- Built a Node.js browser automation runtime using Chrome DevTools Protocol and inter-process communication.
+- Implemented parallel coding workflows with isolated Docker environments, Git checkpoints, and merge-tree-based integration.
+- Designed persistent semantic, episodic, and procedural memory using PostgreSQL and pgvector, including time-sensitive memory weighting.
+- Implemented voice interaction with interruption handling, speaker identification, multimodal input, and visual inspection.
+- Developed browser research, command execution, code generation, UI inspection, and project-context management workflows.
+- Added execution safeguards through directory allowlisting, sandboxing, permission-controlled workflows, and explicit authorization.
+- Extended voice interaction to Kotlin and Swift mobile clients.
 
----
--->
-## 🔥 Featured Production Projects
+**Engineering impact**
+- Coordinated multiple specialized runtimes through a unified orchestration architecture.
+- Connected voice, vision, browser automation, persistent memory, and software development workflows.
+- Built isolated execution and authorization boundaries for agent-driven operations.
 
-Primary demo currently available at https://indielink.in
-
-Full architectural breakdowns and technical PDFs for each project are available at [portfolio.sailik.cloud](https://portfolio.sailik.cloud)
-
-
-
-### 🎯 Real-Time Chat & Friendship System
-**Tech Stack:** Spring Boot • Jakarta WebSocket • Redis • Split-JWT
-
-- ⚡ Real-time messaging with <100ms latency
-- 🔒 Split-JWT architecture (XSS + CSRF resistant)
-- 📁 Multi-format file sharing  with WhatsApp-grade compression
-- 👥 Live user presence tracking
-- 🎨 Dual-token system for uninterrupted large file uploads
-
-**Impact:** Handles concurrent users with seamless media processing across jpg, png, zip, ts, mov formats
+**Core technologies:** Java 21 · Spring Boot · Python · Go · Node.js · gRPC · Protocol Buffers · WebSockets · Docker · PostgreSQL · pgvector · Kotlin · Swift
 
 ---
 
-### 🎬 OptimaStream Pro - Media Processing Engine
-**Tech Stack:** Spring Boot • FFmpeg • ImageMagick • 64-thread parallel processing
+### OptimaStream Pro
+**Media Processing and Upload Infrastructure**
 
-- 🚀 WhatsApp-grade image/video compression
-- 📦 Netflix-style 5MB chunked uploads with session resilience
-- 🔄 Universal format support with automatic cleanup
-- ⚡ Memory-safe processing with <150ms latency
+A media processing system focused on parallel processing, resilient uploads, format handling, and storage workflows.
 
-**Impact:** Processed **4.2+ TB media data** in 18 days • 13,862 pictures • 20,000+ files .
+**Engineering work**
+- Built media processing workflows using Spring Boot, FFmpeg, and ImageMagick.
+- Implemented parallel processing with configurable worker concurrency.
+- Designed chunked uploads with session tracking and recovery behavior.
+- Added format handling, processing coordination, and temporary-file cleanup.
+- Focused on memory-aware processing and efficient media storage.
 
----
-
-### 🧠 Advanced Q&A Application
-**Tech Stack:** Spring Boot • Elasticsearch • Redis • React • Redux Toolkit
-
-- 🔍 Multi-index Elasticsearch search (<100ms query time)
-- 🗳️ Real-time voting system
-- 📝 Git-style answer versioning with rollback
-- 🏗️ Domain-Driven Design (DDD) architecture
-- 🤖 AI chat integration with media support
-
-**Impact:** High-traffic query handling for hundreds of active users with version-controlled playground .
+**Core technologies:** Java · Spring Boot · FFmpeg · ImageMagick · Docker
 
 ---
 
-### 🔐 Authentication & Security Subsystem
-**Tech Stack:** Spring Boot • Redis • JWT • Rate Limiting
+### Real-Time Chat and Social System
+**Messaging · Presence · Media Sharing**
 
-- 🛡️ **Split-JWT architecture** (header/signature in HTTP-only cookie, payload in header)
-- ♻️ Token rotation (3min access TTL, 7d refresh TTL)
-- 🚫 Redis blacklisting with smart TTL management
-- 📊 Dynamic rate limiting (user/IP-based, endpoint-specific)
-- 🎯 Comprehensive logging and threat detection
+A real-time communication subsystem with messaging, user relationships, presence, and media workflows.
 
-**Impact:** Zero security incidents across all production systems • Defends against brute-force, XSS/CSRF, token theft .
+**Engineering work**
+- Implemented real-time messaging using Jakarta WebSocket and Spring Boot.
+- Built user presence and connection lifecycle management.
+- Integrated authentication and token lifecycle controls.
+- Developed media and file-sharing workflows with upload handling.
+- Added friendship, notification, and social interaction capabilities.
 
----
-
-### 💻 DSA Code Execution System (Ongoing)
-**Tech Stack:** Spring Boot • Docker • Python • C++ • Sandboxing
-
-- 🔒 Secure Docker sandboxing with resource limits
-- 🎯 30+ DSA problem type auto-detection
-- ⚙️ Multi-language support (Java, Python, C++)
-- 📊 Real-time execution metrics (memory, CPU, time)
-- 🔄 Async submission tracking with anti-DoS measures
-
-**Impact:** Accurate execution analytics with zero runtime crashes during peak load .
+**Core technologies:** Java · Spring Boot · WebSocket · Redis · JWT
 
 ---
 
-## 📈 Production Metrics (Last 2 Weeks)
-- 🔥 4.2TB+ Media Data Processed
-- ⚡ 110ms Average Response Latency
-- 👥 1K+ Concurrent User Tests Passed
-- 📸 13,862 Images Processed
-- 📦 20,000+ Files Handled
-- ⏰ 130+ Days k8s Uptime (99.99%)
-- 🚀 Zero Downtime Deployments
+### Advanced Q&A Application
+**Search · Versioning · Interactive Content**
 
+A question-and-answer application combining search, content versioning, voting, and AI-assisted interactions.
+
+**Engineering work**
+- Integrated Elasticsearch for multi-index search.
+- Built Redis-backed application workflows.
+- Implemented voting and interactive content features.
+- Designed Git-style answer versioning and rollback capabilities.
+- Integrated AI-assisted chat and media support.
+
+**Core technologies:** Spring Boot · Elasticsearch · Redis · React · Redux Toolkit
 
 ---
 
-## 🎓 Education
+### Authentication and Security Subsystems
+**Application Security · Identity · Session Management**
+
+Security components developed and integrated across application workloads.
+
+**Engineering work**
+- Designed split-token authentication and HTTP-only cookie-based session flows.
+- Implemented token rotation, revocation, and Redis-backed blacklisting.
+- Developed user- and IP-based rate limiting with endpoint-level controls.
+- Added CSRF protections, authentication lifecycle management, and structured security logging.
+- Worked with mTLS, SPIFFE workload identity, network segmentation, and encrypted sensitive data.
+
+**Core technologies:** Spring Security · Java · Redis · JWT · AES-GCM · mTLS · SPIFFE
+
+---
+
+### DSA Code Execution System
+**Secure Code Execution · Sandboxing · Developer Tools · Ongoing**
+
+An execution platform designed to evaluate submitted programs in isolated environments.
+
+**Engineering work**
+- Designed Docker-based execution isolation with resource constraints.
+- Developed asynchronous submission and execution workflows.
+- Planned multi-language support for Java, Python, and C++.
+- Added execution-time, CPU, and memory measurement.
+- Designed submission tracking and abuse-prevention controls.
+
+**Core technologies:** Spring Boot · Docker · Java · Python · C++
+
+---
+
+## Performance and Production Engineering
+
+Performance work across client systems and production workloads has included:
+
+| Metric | Result |
+|---|---:|
+| Production request throughput | ~7,500–8,000 requests/second |
+| Query benchmark throughput | ~70,000–75,000 queries/second |
+| Production query throughput | ~26,000–27,000 queries/second |
+| Response-time optimization | ~2–3 seconds → ~280–320 ms |
+
+Additional engineering work includes:
+- JVM performance tuning and garbage-collection optimization, including Generational ZGC.
+- Reducing tail latency through application and database-level optimization.
+- Query optimization, read-path redesign, batching, and caching.
+- Kubernetes networking, persistent storage, backup, and deployment operations.
+- Application security and service-to-service identity.
+
+*Throughput figures distinguish production workloads from benchmark measurements. They represent different workload and measurement contexts, not a single combined benchmark.*
+
+---
+
+## Technology Stack
+
+<p>
+  <strong>Languages</strong><br>
+  <img src="https://skillicons.dev/icons?i=java,go,python,rust,kotlin,js,ts,sql&perline=8" alt="Programming languages">
+</p>
+
+<p>
+  <strong>Backend and Application Development</strong><br>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,react,vite&perline=8" alt="Backend and frontend technologies">
+</p>
+
+<p>
+  <strong>Databases and Messaging</strong><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis&perline=8" alt="Database technologies">
+  <br>
+  MySQL/InnoDB · PostgreSQL · Redis · ClickHouse · Elasticsearch · gRPC · Protocol Buffers · WebSockets
+</p>
+
+<p>
+  <strong>Infrastructure and Operations</strong><br>
+  <img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,bash,nginx,cloudflare,prometheus,grafana&perline=8" alt="Infrastructure technologies">
+  <br>
+  Calico · Longhorn · Velero · Loki · Cloudflare Tunnel · mTLS · SPIFFE
+</p>
+
+<p>
+  <strong>AI and Automation</strong><br>
+  LLM integrations · BYOK · Speech-to-Text · Text-to-Speech · Computer Vision · Agent Orchestration · Chrome DevTools Protocol · Browser Automation · pgvector
+</p>
+
+---
+
+## Education
 
 **Master of Computer Applications (MCA)**  
-Adamas University, Kolkata, India | 2021 – 2023
+Adamas University, Kolkata · 2021–2023  
+CGPA: 8.40
+
+**Bachelor of Computer Applications (BCA)**  
+Eminent Group of College, Kolkata · 2018–2021  
+CGPA: 9.24
+
+**Additional learning:** NPTEL coursework and certifications in Java, C++ problem solving, and Database Management Systems.
 
 ---
 
-## 📫 Let's Connect
+## Beyond the Code
 
-I'm always open to discussing **backend architecture**, **DevOps**, **Kubernetes**, and **scalable system design**.
+I enjoy working on problems where backend architecture, performance, infrastructure, and application security intersect.
 
-- 🌐 Portfolio: [portfolio.sailik.cloud](https://portfolio.sailik.cloud/)
-- 💼 LinkedIn: [sailiksarkar](https://www.linkedin.com/in/sailiksarkar/)
-- 📧 Email: sarkarsailik1995@gmail.com
-- 📍 Location: Kolkata, India
+I am particularly interested in:
+- Distributed systems and high-throughput backend architecture.
+- JVM internals, concurrency, and performance engineering.
+- Database execution, indexing, caching, and read optimization.
+- Kubernetes networking and production infrastructure.
+- AI agent runtimes, orchestration, and tool execution systems.
 
- 
- 
+---
 
+## Contact
+
+**Sailik Sarkar**  
+Kolkata, India
+
+- [Portfolio](https://portfolio.sailik.in/)
+- [LinkedIn](https://www.linkedin.com/in/sailiksarkar/)
+- [GitHub](https://github.com/SailikSarkar)
+- [Email](mailto:sarkarsailik1995@gmail.com)
