@@ -58,7 +58,7 @@ A full-stack creator platform developed and operated independently. IndieLink co
 
 ### [GhostWire](https://ghostwire.sailik.in/)
 
-**Browser-Native Peer-to-Peer Multi-TB File Transfer · Creator & System Architect **
+**Browser-Native Peer-to-Peer Multi-TB File Transfer · Creator & System Architect**
 
 A browser-based peer-to-peer file transfer system designed to move large files directly between devices without cloud storage uploads, mandatory accounts, or application installation. GhostWire uses WebRTC for direct data transport and a lightweight Rust signaling server for peer coordination and connection establishment.
 
