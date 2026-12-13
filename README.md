@@ -56,6 +56,38 @@ A full-stack creator platform developed and operated independently. IndieLink co
 
 ---
 
+### [GhostWire](https://ghostwire.sailik.in/)
+
+**Browser-Native Peer-to-Peer File Transfer · Creator & System Architect · Open Source**
+
+A browser-based peer-to-peer file transfer system designed to move large files directly between devices without cloud storage uploads, mandatory accounts, or application installation. GhostWire uses WebRTC for direct data transport and a lightweight Rust signaling server for peer coordination and connection establishment.
+
+**Architecture and engineering**
+
+- Built the signaling backend using Rust, Axum, and Tokio, handling room coordination, session management, and WebRTC signaling.
+- Designed browser-native peer-to-peer transport using WebRTC DataChannels, SDP negotiation, ICE candidate exchange, and STUN-based connectivity.
+- Kept file payloads off the signaling server, allowing data to travel directly between connected peers without consuming server bandwidth for file relaying.
+- Implemented chunked file streaming with adaptive message sizing and transfer progress tracking for large-file workloads.
+- Developed application-level end-to-end encryption using AES-256-GCM, with encryption keys kept client-side and exchanged independently of the signaling server.
+- Implemented resumable transfers with browser restart recovery, allowing interrupted transfers to continue without restarting from the beginning.
+- Built receiver-side storage and consolidation workflows to handle large transfers while managing browser storage constraints.
+- Implemented per-chunk authenticated decryption and final whole-file SHA-256 verification after file reconstruction.
+- Optimized the transfer pipeline through asynchronous processing, parallel DataChannel scheduling, buffering, and reduced hot-path processing overhead.
+- Designed the transport to fail gracefully when direct peer connectivity cannot be established, rather than silently falling back to server-side file relaying.
+
+**Engineering impact**
+
+- Successfully tested large-file transfers, including a **521+ GB single-file transfer**, followed by final SHA-256 verification.
+- Accumulated **21 TB of data transferred across testing**.
+- Demonstrated browser-native transfer workflows without requiring a dedicated desktop application or cloud storage intermediary.
+- Designed the architecture around a minimal self-hostable signaling service, keeping file-transfer bandwidth between peers.
+
+**Core technologies:** Rust · Axum · Tokio · React · TypeScript · WebRTC · DataChannels · STUN · ICE · AES-256-GCM · Web Crypto API · SHA-256 · Browser File APIs
+
+**Architecture principle:** Signaling is centralized; file transport is peer-to-peer. The server coordinates connections, while the file payload travels directly between browsers when network conditions permit.
+
+---
+
 ### Roxy AI / Omni Studio
 **Voice-First Autonomous AI Agent · Creator & System Architect · Private Working System**
 
